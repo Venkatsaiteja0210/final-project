@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduPredict AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav>
+            <div class="logo">🎓 EduPredict AI</div>
+            <span class="nav-tag">Smart Learning Platform</span>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Predict Your Academic Future</h1>
+            <p>
+                Discover your estimated examination score,
+                understand your performance and build a smarter
+                study routine with AI.
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-card">
+            <h2>Welcome, Student! 👋</h2>
+            <p>
+                Enter your academic details below to estimate
+                your final examination grade.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>📚 Student Information</h2>
+
+            <form id="predictionForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="g1">First Period Grade (G1)</label>
+                        <input type="number" id="g1"
+                               min="0" max="20" step="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="g2">Second Period Grade (G2)</label>
+                        <input type="number" id="g2"
+                               min="0" max="20" step="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studytime">Weekly Study Time</label>
+                        <select id="studytime" required>
+                            <option value="">Select study time</option>
+                            <option value="1">Less than 2 hours</option>
+                            <option value="2">2–5 hours</option>
+                            <option value="3">5–10 hours</option>
+                            <option value="4">More than 10 hours</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="absences">Number of Absences</label>
+                        <input type="number" id="absences"
+                               min="0" max="93" step="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="failures">Previous Class Failures</label>
+                        <input type="number" id="failures"
+                               min="0" max="3" step="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Student Age</label>
+                        <input type="number" id="age"
+                               min="15" max="22" step="1" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="target">Target Grade (0–20)</label>
+                        <input type="number" id="target"
+                               min="0" max="20" value="15" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="predictBtn">
+                    Predict My Score 🚀
+                </button>
+
+                <p id="errorMessage" class="error-message"></p>
+
+            </form>
+        </section>
+
+        <section class="card result-card" id="resultSection" hidden>
+
+            <h2>🎯 Your Prediction Result</h2>
+
+            <div class="score-display">
+                <span id="predictedScore">0</span>
+                <small>/ 20</small>
+            </div>
+
+            <p id="resultMessage"></p>
+
+            <div class="divider"></div>
+
+            <h2>📖 Personalized Study Planner</h2>
+
+            <ul id="studyPlan"></ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>EduPredict AI | Student Exam Score Estimator & Study Planner</p>
+        <p>Powered by Machine Learning</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
