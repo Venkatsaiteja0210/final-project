@@ -6,7 +6,7 @@ import joblib
 import pandas as pd
 
 from study_planner import generate_study_plan
-
+ 
 app = Flask(__name__)
 
 # Allow requests from your GitHub Pages site.
