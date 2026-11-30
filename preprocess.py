@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # Dataset location
 DATASET_PATH = BASE_DIR / "dataset" / "student-mat.csv"
-
+ 
 def load_dataset():
     if not DATASET_PATH.exists():
         raise FileNotFoundError(
