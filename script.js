@@ -3,7 +3,7 @@ const predictBtn = document.getElementById("predictBtn");
 const resultSection = document.getElementById("resultSection");
 const errorMessage = document.getElementById("errorMessage");
 
-form.addEventListener("submit", async function (event) {
+form.addEventListener("submit", async function (event) { 
     event.preventDefault();
 
     errorMessage.style.display = "none";
