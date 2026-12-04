@@ -10,7 +10,7 @@ def generate_study_plan(predicted_score, target_score, studytime):
     # General recommendations
     recommendations.append("Revise your class notes regularly.")
     recommendations.append("Practice previous examination questions.")
-    recommendations.append("Take short breaks between study sessions.")
+    recommendations.append("Take short breaks between study sessions.") 
 
     # Study time recommendations
     if studytime == 1:
